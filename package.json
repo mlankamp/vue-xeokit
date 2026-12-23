@@ -14,7 +14,7 @@
     "lint": "run-s lint:*"
   },
   "dependencies": {
-    "@xeokit/xeokit-sdk": "2.6.114",
+    "@xeokit/xeokit-sdk": "2.6.115",
     "vue": "^3.5.47",
     "vuetify": "^4.4.0"
   },
